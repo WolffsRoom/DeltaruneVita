@@ -47,7 +47,7 @@ DeltaruneVita runs the official Windows/Steam GameMaker data through a Vita-focu
   <tbody>
     <tr>
       <td align="center">
-        <img src="https://camo.githubusercontent.com/94eb4e81f1156a1341696b08a5e7b2c6ef737c9648bcc4261db936a8dbf36e7e/68747470733a2f2f7374617469632e77696b69612e6e6f636f6f6b69652e6e65742f64656c746172756e652f696d616765732f342f34342f436861707465725f315f6c6f676f2e706e672f7265766973696f6e2f6c61746573743f63623d3230323530373233313832313335" width="48" alt="Chapter 1">
+        <img src="https://static.wikia.nocookie.net/deltarune/images/4/44/Chapter_1_logo.png/revision/latest?cb=20250723182135" width="48" alt="Chapter 1">
         <br><b>Chapter 1</b>
       </td>
       <td align="center"><b>Playable</b></td>
